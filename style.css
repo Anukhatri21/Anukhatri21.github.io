@@ -181,3 +181,7 @@ section.s .card:not(.paper):not(.skill){background:linear-gradient(135deg,color-
 .rows li{border-bottom-color:color-mix(in srgb,var(--pink) 18%,var(--line))}
 .rows em{color:var(--teal)}
 .tl .when{color:var(--teal)}
+.blobs i{opacity:.38}
+.blobs i:nth-child(2){right:-4%;top:-120px}
+.hero .affil{color:var(--ink);font-weight:500}
+.hero .kicker{color:var(--pink);font-weight:500}
