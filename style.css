@@ -211,3 +211,4 @@ h1 em{background:none;-webkit-background-clip:initial;background-clip:initial;co
 .kicker{color:var(--mute);font-weight:400}
 /* neutral dates */
 .tl .when,.rows em{color:var(--mute)}
+.hero .kicker{color:var(--mute);font-weight:400}
