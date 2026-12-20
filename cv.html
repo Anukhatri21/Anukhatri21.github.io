@@ -1,29 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CV & Skills | Anushree Khatri</title>
 <meta name="description" content="Anushree Khatri, Ph.D. candidate in Economics at Shiv Nadar Institution of Eminence. Development, labour and applied microeconomics.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><div class="wrap bar"><a class="brand" href="index.html">Anushree Khatri</a><nav><a href="index.html">Home</a><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="talks.html">Talks & Awards</a><a href="cv.html" class="on">CV & Skills</a></nav></div></header>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html">Anushree<i>.</i>Khatri</a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="talks.html">Talks & Awards</a><a href="cv.html" class="on" aria-current="page">CV & Skills</a></nav>
+<div class="tools"><button class="icon" id="palbtn" aria-label="Quick search" title="Quick search (press / or Ctrl+K)">search /</button><button class="icon" id="theme" aria-label="Toggle dark mode">dark</button></div>
+</div></header>
 <main>
-<section class="wrap pagehead">
-    <h2>CV and skills</h2>
-<p><a class="btn" href="Anushree_Khatri_CV.pdf">Download CV (PDF)</a></p>
+<section class="wrap s pagehead">
+<h2>CV &amp; Skills</h2>
+<p class="sub">A two-page CV, plus the tools I use for empirical work.</p>
+<p><a class="btn" href="Anushree_Khatri_CV.pdf">Download CV (PDF)</a><a class="btn ghost" href="mailto:ak510@snu.edu.in">Email me</a></p>
 <h3>Technical skills</h3>
-    <ul class="rows">
-      <li><span><strong>Stata</strong> (proficient): panel data, difference-in-differences, IV estimation</span></li>
-      <li><span><strong>Python</strong>: large-scale download, cleaning and spatial aggregation of IMD and ERA-5 gridded climate data</span></li>
-      <li><span><strong>R</strong>: data analysis and visualisation</span></li>
-      <li><span><strong>QGIS</strong>: spatial analysis and mapping for district-level research</span></li>
-      <li><span><strong>LaTeX</strong>: typesetting</span></li>
-    </ul>
-  </section>
+<div class="grid g2"><div class="card skill rv"><b>Stata</b><small>Proficient</small><span>Panel data, difference-in-differences and IV estimation, applied across multiple research projects.</span></div><div class="card skill rv"><b>Python</b><small>Working knowledge</small><span>Automated large-scale download, cleaning and spatial aggregation of IMD and ERA-5 gridded climate datasets; district-level data construction.</span></div><div class="card skill rv"><b>R</b><small>Working knowledge</small><span>Data analysis and visualisation.</span></div><div class="card skill rv"><b>QGIS</b><small>Working knowledge</small><span>Spatial data analysis and mapping for district-level economic research.</span></div><div class="card skill rv"><b>LaTeX</b><small>Typesetting</small><span>Papers, slides and documents.</span></div></div>
+<h3>Experience</h3>
+<ul class="rows">
+<li><span><strong>Teaching Fellow</strong>, Ashoka University (undergraduate)</span><em>2025 – 2026</em></li>
+<li><span><strong>Teaching Assistant</strong>, Shiv Nadar IoE (undergraduate and postgraduate)</span><em>2020 – 2025</em></li>
+<li><span><strong>Research Assistant</strong> to Dr. Shabana Mitra</span><em>Spring 2023</em></li>
+</ul>
+</section>
 </main>
-<footer class="wrap foot"><p>&copy; <span id="y">2026</span> Anushree Khatri &middot; <a href="mailto:ak510@snu.edu.in">ak510@snu.edu.in</a></p></footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<footer class="wrap foot">&copy; <span id="y">2026</span> Anushree Khatri &middot; <a href="mailto:ak510@snu.edu.in">ak510@snu.edu.in</a> &middot; Press <b>/</b> to search the site</footer>
+<div id="pal" role="dialog" aria-label="Quick search"><div class="box"><input placeholder="Jump to a page or paper…" aria-label="Search"><ul></ul></div></div>
+<script>window.PAL=[{"t": "Home", "k": "page", "u": "index.html"}, {"t": "Research", "k": "page", "u": "research.html"}, {"t": "Teaching", "k": "page", "u": "teaching.html"}, {"t": "Talks & Awards", "k": "page", "u": "talks.html"}, {"t": "CV & Skills", "k": "page", "u": "cv.html"}, {"t": "Heat, Gender, and Time: The Impact of Temperature on Time Allocation i\u2026", "k": "paper", "u": "research.html#p-heat"}, {"t": "Mission Indradhanush: Revolutionising Child Health Through Vaccination", "k": "paper", "u": "research.html#p-vaccination"}, {"t": "Effect of State's Language Policy on Learning Outcomes of Linguistic M\u2026", "k": "paper", "u": "research.html#p-language"}, {"t": "Download CV (PDF)", "k": "file", "u": "Anushree_Khatri_CV.pdf"}, {"t": "Email Anushree", "k": "contact", "u": "mailto:ak510@snu.edu.in"}];</script>
+<script src="app.js"></script>
 </body>
 </html>
