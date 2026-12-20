@@ -100,3 +100,4 @@ button.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-colo
 #pal li.sel{background:var(--bg2);color:var(--accent)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 @media(max-width:600px){.rows li{flex-direction:column;gap:0}.tools{order:2}}
+.ur{font:italic 500 .95rem Fraunces,serif;color:var(--accent);white-space:nowrap}
