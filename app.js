@@ -50,3 +50,21 @@ var y=$('#y');if(y)y.textContent=new Date().getFullYear();
 })();
 /* magnetic social icons */
 (function(){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('.soc').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;el.style.translate=(x*6)+'px '+(y*6-3)+'px'});el.addEventListener('pointerleave',function(){el.style.translate=''})})})();
+/* atlas */
+(function(){var A=window.ATLAS,map=document.getElementById('map');if(!A||!map)return;
+var $=function(s){return document.querySelector(s)},tiles=[].slice.call(map.querySelectorAll('.tile')),layer='research',sel=null,names={};A.tiles.forEach(function(t){names[t.c]=t.n});
+var ph=$('#ph'),pb=$('#pb'),pl=$('#pl');
+function li(t,h){var l=document.createElement('li'),sp=document.createElement('span');if(h){var a=document.createElement('a');a.href=h;a.textContent=t;sp.appendChild(a)}else sp.textContent=t;l.appendChild(sp);pl.appendChild(l)}
+function panel(){pl.innerHTML='';var L=A.layers[layer];
+ if(sel){ph.textContent=names[sel];var items=layer==='research'?null:(L.by[sel]||[]);
+  if(layer==='research'){pb.textContent='My three papers study India as a whole, so every state is part of the picture.';A.papers.forEach(function(p){li(p.t,p.u)})}
+  else if(items.length){pb.textContent=L.label;items.forEach(function(t){li(t)})}
+  else pb.textContent='Nothing marked here yet for "'+L.label.toLowerCase()+'".'}
+ else{ph.textContent=L.label;pb.textContent=L.blurb;if(layer==='research')A.papers.forEach(function(p){li(p.t,p.u)});else Object.keys(L.by).forEach(function(c){L.by[c].forEach(function(t){li(names[c]+': '+t)})})}}
+function paint(){var L=A.layers[layer];tiles.forEach(function(t){var c=t.dataset.c,on=layer==='research'||!!L.by[c];t.classList.toggle('on',on);t.classList.toggle('dim',!on&&layer!=='research');t.classList.toggle('sel',c===sel)});panel()}
+tiles.forEach(function(t){t.addEventListener('click',function(){sel=sel===t.dataset.c?null:t.dataset.c;paint()});t.addEventListener('mouseenter',function(){if(!sel){ph.textContent=names[t.dataset.c]}});t.addEventListener('mouseleave',function(){if(!sel)panel()})});
+[].slice.call(document.querySelectorAll('#layers .chip')).forEach(function(b){b.addEventListener('click',function(){layer=b.dataset.layer;sel=null;[].slice.call(document.querySelectorAll('#layers .chip')).forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});paint()})});
+/* ripple in research layer */
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){var t0=0;(function loop(ts){if(layer==='research'){tiles.forEach(function(t,i){var r=t.getBoundingClientRect();var v=.5+.5*Math.sin(ts/900+i*.55);t.style.opacity=(.55+.45*v).toFixed(2)})}else tiles.forEach(function(t){t.style.opacity=''});requestAnimationFrame(loop)})(0)}
+paint()})();
