@@ -101,3 +101,22 @@ button.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-colo
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 @media(max-width:600px){.rows li{flex-direction:column;gap:0}.tools{order:2}}
 .ur{font:italic 500 .95rem Fraunces,serif;color:var(--accent);white-space:nowrap}
+/* social icons */
+.soc{position:relative;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;transition:transform .25s cubic-bezier(.3,1.6,.5,1),background .2s,color .2s,border-color .2s,box-shadow .25s}
+.soc svg{width:17px;height:17px;transition:transform .3s}
+.soc:hover,.soc:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);transform:translateY(-3px) scale(1.12);box-shadow:0 8px 18px rgba(194,65,12,.35)}
+.soc:hover svg{transform:rotate(-8deg) scale(1.08)}
+.soc[data-tip]::after{content:attr(data-tip);position:absolute;top:calc(100% + 8px);left:50%;transform:translate(-50%,-4px);background:var(--ink);color:var(--bg);font:11px "JetBrains Mono",monospace;padding:3px 9px;border-radius:6px;opacity:0;pointer-events:none;white-space:nowrap;transition:.2s}
+.soc[data-tip]:hover::after,.soc[data-tip]:focus-visible::after{opacity:1;transform:translate(-50%,0)}
+.find{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0 0}
+.find .mono{font-size:12px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;margin-right:2px}
+.soc.big{width:auto;height:46px;border-radius:99px;padding:0 20px 0 6px;gap:10px;font:500 13px "JetBrains Mono",monospace}
+.soc.big .ic{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--bg2);transition:.25s}
+.soc.big svg{width:19px;height:19px}
+.soc.big:hover .ic{background:rgba(255,255,255,.22)}
+.soc.big b{font-weight:500}
+.soc.big::after{display:none}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(194,65,12,.45)}100%{box-shadow:0 0 0 14px rgba(194,65,12,0)}}
+.soc.big .ic{animation:ping 2.6s infinite}
+.soc.big:hover .ic{animation:none}
+@media(max-width:600px){.tools .soc{display:inline-flex}.find .mono{width:100%}}

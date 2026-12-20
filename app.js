@@ -48,3 +48,5 @@ document.addEventListener('keydown',function(e){var typing=/INPUT|TEXTAREA/.test
 var pb=$('#palbtn');if(pb)pb.addEventListener('click',open)}
 var y=$('#y');if(y)y.textContent=new Date().getFullYear();
 })();
+/* magnetic social icons */
+(function(){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('.soc').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;el.style.translate=(x*6)+'px '+(y*6-3)+'px'});el.addEventListener('pointerleave',function(){el.style.translate=''})})})();
