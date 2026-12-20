@@ -204,3 +204,10 @@ section.s .card:not(.paper):not(.skill){background:linear-gradient(135deg,color-
  .bubbles,.bubhint{grid-column:1;grid-row:auto}
  .bubbles{height:330px;margin-top:26px}
 }
+/* ---- calmer hero ---- */
+.hero .wrap.herogrid{display:block;padding-top:90px;padding-bottom:64px}
+.hero .herotext{max-width:640px}
+h1 em{background:none;-webkit-background-clip:initial;background-clip:initial;color:color-mix(in srgb,var(--accent) 45%,var(--ink));padding:0}
+.kicker{color:var(--mute);font-weight:400}
+/* neutral dates */
+.tl .when,.rows em{color:var(--mute)}
