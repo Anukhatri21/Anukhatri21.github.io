@@ -179,3 +179,4 @@ h1,h2,h3{letter-spacing:-.015em}
 .night .lab rect{fill:#fffaf0}.night .lab text{fill:#1b2140}
 @media(max-width:759px){.p-talks .band h1{font-size:clamp(2rem,9.4vw,3.4rem)}.p-talks .band .pic{height:96px}}
 @media(min-width:760px){.htext{padding-top:38px}.hero h1{font-size:clamp(5rem,9.6vw,8.4rem);margin:8px 0 18px}.asks{font-size:clamp(1.9rem,3.3vw,2.8rem)}.stage{height:clamp(330px,29.7vw,560px);margin-top:-98px}}
+.only{padding:18px 0 60px}
